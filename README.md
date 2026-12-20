@@ -7,6 +7,12 @@
 在 DSH 里打开 **插件 → 发现 → 索引源**，添加：
 
 ```
+https://raw.githubusercontent.com/feiyuwsg/dsh-shiguang-catalog/main/index.json
+```
+
+本机实测 raw 地址可用；如本机访问 raw 不通，可换 jsDelivr（内容相同）：
+
+```
 https://cdn.jsdelivr.net/gh/feiyuwsg/dsh-shiguang-catalog@main/index.json
 ```
 
