@@ -66,12 +66,12 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1797805264,
+          "version": "0.1.1",
+          "publishTimestamp": 1797811578,
           "source": {
             "type": "git",
             "url": "https://github.com/feiyuwsg/dsh-shiguang-fold",
-            "commit": "f79ef60ae70bf7922a799bef9fbb297439337cb7"
+            "commit": "eb336bc08751ab25ff350e63b9dabfe9c689bb94"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.1 <0.4.0-0"
