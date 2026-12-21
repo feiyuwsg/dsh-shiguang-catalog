@@ -108,12 +108,12 @@
       },
       "versions": [
         {
-          "version": "0.10.0",
-          "publishTimestamp": 1797805433,
+          "version": "0.10.1",
+          "publishTimestamp": 1797853212,
           "source": {
             "type": "git",
             "url": "https://github.com/feiyuwsg/dsh-shiguang-handover",
-            "commit": "9948b8a855ccfbefbe33f1b1df4a36afe58df119"
+            "commit": "c17b5a339fa8f71384756f6a7c91f5fd4a25dfca"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.1 <0.4.0-0"

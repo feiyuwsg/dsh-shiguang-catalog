@@ -1,0 +1,332 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "拾光插件索引",
+    "en": "Shiguang Plugin Index"
+  },
+  "description": {
+    "zh": "拾光系列七个插件的市场索引（GitHub 安装源）。",
+    "en": "Market index for the seven Shiguang plugins (GitHub sources)."
+  },
+  "metadata": {
+    "categories": {
+      "session": {
+        "title": {
+          "zh": "会话与消息",
+          "en": "Sessions & Messages"
+        }
+      },
+      "memory": {
+        "title": {
+          "zh": "记忆",
+          "en": "Memory"
+        }
+      },
+      "notify": {
+        "title": {
+          "zh": "通知与集成",
+          "en": "Notifications & Integrations"
+        }
+      },
+      "tools": {
+        "title": {
+          "zh": "工具与能力",
+          "en": "Tools & Capabilities"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-shiguang-fold",
+      "title": {
+        "zh": "拾光·上下文折叠",
+        "en": "Shiguang Context Fold"
+      },
+      "description": {
+        "zh": "把已经结束的旧对话压成由模型自己写的摘要块，带折叠与合并提醒、到期遗忘和提及续期。三个工具，本地 JSONL 存储，不联网。",
+        "en": "Folds finished old conversations into summary blocks written by the model itself, with fold and merge reminders, time-based expiry and mention-based renewal. Three tools, local JSONL storage, no network."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4iuS4i+aWh+aKmOWPoCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY4YTViIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2MyNDEwYyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTYiIGZpbGw9InVybCgjZykiLz4KICA8cGF0aCBkPSJNMTQgMjJoMjhhNCA0IDAgMCAxIDQgNHYxNGE0IDQgMCAwIDEtNCA0SDIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTUwIDE4bC0xMiAwIDEyIC0xMHoiIGZpbGw9IiNmZmQ5YzIiLz4KICA8cGF0aCBkPSJNMjAgMzRoMTgiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI0MiIgY3k9IjQyIiByPSIzLjUiIGZpbGw9IiNmZmQ5YzIiLz4KPC9zdmc+",
+      "author": "DD",
+      "homepage": "https://github.com/feiyuwsg/dsh-shiguang-fold",
+      "repository": {
+        "url": "https://github.com/feiyuwsg/dsh-shiguang-fold.git"
+      },
+      "metadata": {
+        "category": "session",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "context",
+          "compaction",
+          "fold"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797805264,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/feiyuwsg/dsh-shiguang-fold",
+            "commit": "f79ef60ae70bf7922a799bef9fbb297439337cb7"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-shiguang-handover",
+      "title": {
+        "zh": "拾光·人格运行包",
+        "en": "Shiguang Persona Runtime"
+      },
+      "description": {
+        "zh": "给 AI 一副不会忘的骨架：三行交接、一份清单与白名单、一次体检，外加情绪账与锚；不联网，只读写工作区里的纯文本。",
+        "en": "A skeleton so an AI does not forget: a three-line handover, one checklist and allow-list, one health check, plus a mood ledger and anchors; plain text in the workspace, no network."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS6uuagvOi/kOihjOWMhSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNGY3Y2ZmIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzJiM2I4ZiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTYiIGZpbGw9InVybCgjZykiLz4KICA8cGF0aCBkPSJNMTYgMjRoMjBhNiA2IDAgMCAxIDYgNnYyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTQ4IDQwSDI4YTYgNiAwIDAgMS02LTZ2LTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuODUiLz4KICA8Y2lyY2xlIGN4PSI0NCIgY3k9IjI0IiByPSI0IiBmaWxsPSIjOWZkMGZmIi8+CiAgPGNpcmNsZSBjeD0iMjAiIGN5PSI0MCIgcj0iNCIgZmlsbD0iIzlmZDBmZiIvPgo8L3N2Zz4K",
+      "author": "DD",
+      "homepage": "https://github.com/feiyuwsg/dsh-shiguang-handover",
+      "repository": {
+        "url": "https://github.com/feiyuwsg/dsh-shiguang-handover.git"
+      },
+      "metadata": {
+        "category": "session",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "persona",
+          "handover",
+          "agent"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.10.0",
+          "publishTimestamp": 1797805433,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/feiyuwsg/dsh-shiguang-handover",
+            "commit": "9948b8a855ccfbefbe33f1b1df4a36afe58df119"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-shiguang-memory",
+      "title": {
+        "zh": "拾光·记忆",
+        "en": "Shiguang Memory"
+      },
+      "description": {
+        "zh": "记忆：原话入舱、persona_recall、m3_search、长期/临时场景卡与旧对话联想注入、场景卡自动调度。脚本与数据留在工作区，可配置。",
+        "en": "Memory: speech to vault, persona_recall, m3_search, long/temp scene-card and dialog recall injection, scene tick scheduling."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4iuS4i+aWh+aKmOWPoCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY4YTViIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2MyNDEwYyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTYiIGZpbGw9InVybCgjZykiLz4KICA8cGF0aCBkPSJNMTQgMjJoMjhhNCA0IDAgMCAxIDQgNHYxNGE0IDQgMCAwIDEtNCA0SDIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTUwIDE4bC0xMiAwIDEyIC0xMHoiIGZpbGw9IiNmZmQ5YzIiLz4KICA8cGF0aCBkPSJNMjAgMzRoMTgiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI0MiIgY3k9IjQyIiByPSIzLjUiIGZpbGw9IiNmZmQ5YzIiLz4KPC9zdmc+",
+      "author": "DD",
+      "homepage": "https://github.com/feiyuwsg/dsh-shiguang-memory",
+      "repository": {
+        "url": "https://github.com/feiyuwsg/dsh-shiguang-memory.git"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "memory",
+          "recall",
+          "scene"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797805285,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/feiyuwsg/dsh-shiguang-memory",
+            "commit": "0b3a8cf73b391a1bdc17a3c6c8f9362f7df8a406"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-shiguang-qq",
+      "title": {
+        "zh": "拾光·QQ 群",
+        "en": "Shiguang QQ"
+      },
+      "description": {
+        "zh": "QQ 群会话适配：群工具（跟随/回话/表情包/黑话）、群会话工具白名单与路径隔离。依赖 dsh-im 的全局表，缺了工具照常注册、调用时返回没调到。",
+        "en": "QQ group chat adaptation: group tools (follow/reply/stickers/slang), tool allow-list and path isolation for QQ sessions. Soft-depends on dsh-im globals."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4iuS4i+aWh+aKmOWPoCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY4YTViIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2MyNDEwYyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTYiIGZpbGw9InVybCgjZykiLz4KICA8cGF0aCBkPSJNMTQgMjJoMjhhNCA0IDAgMCAxIDQgNHYxNGE0IDQgMCAwIDEtNCA0SDIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTUwIDE4bC0xMiAwIDEyIC0xMHoiIGZpbGw9IiNmZmQ5YzIiLz4KICA8cGF0aCBkPSJNMjAgMzRoMTgiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI0MiIgY3k9IjQyIiByPSIzLjUiIGZpbGw9IiNmZmQ5YzIiLz4KPC9zdmc+",
+      "author": "DD",
+      "homepage": "https://github.com/feiyuwsg/dsh-shiguang-qq",
+      "repository": {
+        "url": "https://github.com/feiyuwsg/dsh-shiguang-qq.git"
+      },
+      "metadata": {
+        "category": "notify",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "qq",
+          "group"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797805304,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/feiyuwsg/dsh-shiguang-qq",
+            "commit": "ebb16cd4d623c7543206525345bb1887f2a99d16"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-shiguang-result",
+      "title": {
+        "zh": "拾光·结果观测",
+        "en": "Shiguang Result"
+      },
+      "description": {
+        "zh": "工具结果观测：每次工具返回记一行（工具名、字数、空/错/超长），供周检报数；不改结果本身。",
+        "en": "Tool result ledger: one line per tool return (tool, chars, empty/error/long) for weekly review; does not alter results."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4iuS4i+aWh+aKmOWPoCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY4YTViIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2MyNDEwYyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTYiIGZpbGw9InVybCgjZykiLz4KICA8cGF0aCBkPSJNMTQgMjJoMjhhNCA0IDAgMCAxIDQgNHYxNGE0IDQgMCAwIDEtNCA0SDIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTUwIDE4bC0xMiAwIDEyIC0xMHoiIGZpbGw9IiNmZmQ5YzIiLz4KICA8cGF0aCBkPSJNMjAgMzRoMTgiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI0MiIgY3k9IjQyIiByPSIzLjUiIGZpbGw9IiNmZmQ5YzIiLz4KPC9zdmc+",
+      "author": "DD",
+      "homepage": "https://github.com/feiyuwsg/dsh-shiguang-result",
+      "repository": {
+        "url": "https://github.com/feiyuwsg/dsh-shiguang-result.git"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "tools",
+          "result",
+          "observability"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797805324,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/feiyuwsg/dsh-shiguang-result",
+            "commit": "d3f5c6de85d22213b95401e621bdcb0eeb004199"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-shiguang-tools-lite",
+      "title": {
+        "zh": "拾光·工具开关",
+        "en": "Shiguang Tools Lite"
+      },
+      "description": {
+        "zh": "主格工具按需开关：默认 lite 隐藏重工具，省每轮工具定义 token；main_tools_switch 随时切 full/lite。",
+        "en": "On-demand tool switch for the main session: lite hides heavy tools to save per-turn tool definition tokens; main_tools_switch flips to full/lite."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4iuS4i+aWh+aKmOWPoCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY4YTViIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2MyNDEwYyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTYiIGZpbGw9InVybCgjZykiLz4KICA8cGF0aCBkPSJNMTQgMjJoMjhhNCA0IDAgMCAxIDQgNHYxNGE0IDQgMCAwIDEtNCA0SDIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTUwIDE4bC0xMiAwIDEyIC0xMHoiIGZpbGw9IiNmZmQ5YzIiLz4KICA8cGF0aCBkPSJNMjAgMzRoMTgiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI0MiIgY3k9IjQyIiByPSIzLjUiIGZpbGw9IiNmZmQ5YzIiLz4KPC9zdmc+",
+      "author": "DD",
+      "homepage": "https://github.com/feiyuwsg/dsh-shiguang-tools-lite",
+      "repository": {
+        "url": "https://github.com/feiyuwsg/dsh-shiguang-tools-lite.git"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "tools",
+          "lite"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797805345,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/feiyuwsg/dsh-shiguang-tools-lite",
+            "commit": "80625826acb54386a9b5584ff34422fb1120cfe4"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-shiguang-worklog",
+      "title": {
+        "zh": "拾光·工作记录",
+        "en": "Shiguang Worklog"
+      },
+      "description": {
+        "zh": "工具失败时补一行指路（工具坑.md）；edit/write 成功后记文件变动账（文件变动.jsonl 与最新索引）。",
+        "en": "On tool failure adds a pointer line to the tool pitfalls doc; on successful edit/write logs the file change ledger."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4iuS4i+aWh+aKmOWPoCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY4YTViIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2MyNDEwYyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTYiIGZpbGw9InVybCgjZykiLz4KICA8cGF0aCBkPSJNMTQgMjJoMjhhNCA0IDAgMCAxIDQgNHYxNGE0IDQgMCAwIDEtNCA0SDIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTUwIDE4bC0xMiAwIDEyIC0xMHoiIGZpbGw9IiNmZmQ5YzIiLz4KICA8cGF0aCBkPSJNMjAgMzRoMTgiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI0MiIgY3k9IjQyIiByPSIzLjUiIGZpbGw9IiNmZmQ5YzIiLz4KPC9zdmc+",
+      "author": "DD",
+      "homepage": "https://github.com/feiyuwsg/dsh-shiguang-worklog",
+      "repository": {
+        "url": "https://github.com/feiyuwsg/dsh-shiguang-worklog.git"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "worklog",
+          "log"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797805365,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/feiyuwsg/dsh-shiguang-worklog",
+            "commit": "2505abe2e894f99b7ac60b329aa8225866feafa3"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}
