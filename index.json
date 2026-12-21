@@ -150,12 +150,12 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1797805285,
+          "version": "0.1.1",
+          "publishTimestamp": 1797854805,
           "source": {
             "type": "git",
             "url": "https://github.com/feiyuwsg/dsh-shiguang-memory",
-            "commit": "0b3a8cf73b391a1bdc17a3c6c8f9362f7df8a406"
+            "commit": "60d6d47753f8042bfe2330dd750141a3e26b35b8"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.1 <0.4.0-0"
